@@ -186,6 +186,7 @@ p { max-width: 64ch; margin: 0; }
 .line .when { font: 400 13px/1.6 var(--mono); color: var(--muted); font-variant-numeric: tabular-nums; }
 .line .what { font-weight: 500; }
 .line .what span { color: var(--muted); font-weight: 400; }
+.portrait { width: 200px; height: auto; aspect-ratio: 1; object-fit: cover; border: 1px solid var(--rule); }
 .about-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; }
 @media (max-width: 860px) { .about-grid { grid-template-columns: minmax(0, 1fr); } }
 .stackline { font: 400 13px/1.9 var(--mono); color: var(--muted); }
@@ -232,6 +233,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
   .pov article { padding-block: 20px; }
   .line li { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; font-size: 15px; }
   .line .when { font-size: 12px; }
+  .portrait { width: 140px; }
   .direct dd { font-size: 16px; }
   form { margin-inline: calc(clamp(16px, 5vw, 64px) * -1); border-inline: 0; }
   form .btn { justify-self: stretch; justify-content: space-between; }
